@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Terms of Service · Skarosz Stats</title>
-<link rel="icon" href="icon.png">
+<title>Privacy Policy · Skarosz Stats</title>
+<link rel="icon" href="../icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:wght@400;600&family=Fira+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -59,23 +59,26 @@ footer{max-width:860px;margin:0 auto;padding:0 max(5vw,16px) 40px;color:var(--mu
     </div>
   </div>
 </header>
-<nav><div class="in"><a href="./">About</a><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a></div></nav>
+<nav><div class="in"><a href="../">About</a><a href="../terms.html/">Terms of Service</a><a href="../privacy.html/">Privacy Policy</a></div></nav>
 <main>
-<section id="terms">
-  <h2>Terms of Service</h2>
+<section id="privacy">
+  <h2>Privacy Policy</h2>
   <p class="date">Effective 8 December 2026</p>
-  <h3>1. The service</h3>
-  <p>Skarosz Stats ("the app") is free software provided for personal use. It displays statistics of videos on accounts that you own, obtained from TikTok and YouTube through their official APIs.</p>
-  <h3>2. Your account and permissions</h3>
-  <p>You sign in to TikTok yourself and choose which permissions to grant. The app requests only <code>user.info.basic</code>, <code>user.info.stats</code> and <code>video.list</code>. You may revoke access at any time from the app (Sign out) or from your TikTok settings.</p>
-  <h3>3. Acceptable use</h3>
-  <p>Use the app only with accounts you own or are allowed to manage, and in line with the TikTok Terms of Service, the YouTube Terms of Service and the Google API Services terms. Do not use the app to collect data about other people.</p>
-  <h3>4. Third-party platforms</h3>
-  <p>TikTok and YouTube are operated by their own companies. The app is not affiliated with, endorsed by or sponsored by TikTok or YouTube. Statistics are shown as the platforms provide them and may be delayed or incomplete.</p>
-  <h3>5. No warranty</h3>
-  <p>The app is provided "as is", without warranty of any kind. To the extent permitted by law, the developer is not liable for any loss arising from its use.</p>
-  <h3>6. Changes</h3>
-  <p>These terms may be updated. The effective date above shows the latest version.</p>
+  <h3>What the app reads</h3>
+  <ul>
+    <li>From TikTok, after you sign in: your open ID, display name and avatar; follower, likes and video counts; and for your public videos their ID, title or description, publish time, duration, share link and view, like, comment and share counts.</li>
+    <li>From YouTube, using your API key: public statistics of the channel you enter (title, subscriber, view and video counts) and of its videos (title, publish time, duration, view, like and comment counts).</li>
+  </ul>
+  <h3>Where it is stored</h3>
+  <p>Everything stays on your computer. Statistics are saved in a local database file inside the app folder. TikTok access and refresh tokens, the TikTok client credentials and the YouTube API key are stored in Windows Credential Manager. The app has no server, and nothing is sent to the developer.</p>
+  <h3>Sharing</h3>
+  <p>The app does not sell, share or transfer your data to anyone. It connects only to TikTok and Google (YouTube) APIs to fetch the statistics described above. It contains no analytics, advertising or tracking.</p>
+  <h3>Retention and deletion</h3>
+  <p>Data is kept until you delete it. Sign out in the app to revoke the TikTok token and remove it from your computer. Delete the app's <code>data</code> folder to remove stored statistics, and remove the "SkaroszStats" entries in Windows Credential Manager to remove keys.</p>
+  <h3>Children</h3>
+  <p>The app is not intended for children under 13.</p>
+  <h3>Changes</h3>
+  <p>This policy may be updated. The effective date above shows the latest version.</p>
 </section>
 </main>
 <footer>Skarosz Stats · not affiliated with TikTok or YouTube</footer>
