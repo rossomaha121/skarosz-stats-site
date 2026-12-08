@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skarosz Stats</title>
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:wght@400;600&family=Fira+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal, short, plain — a legal page for a one-person tool
+   IDEA: the app's own control-desk look (graphite, cobalt rule, red tally dot)
+   PICTURE: the app icon (three bars) large beside the name
+   COLOUR and TYPE: graphite / white, cobalt rule, red tally; Fira Sans Condensed + Fira Sans
+   LAYOUT: one column memo, sticky section links, Terms and Privacy as anchored sections */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0B0B0D);--ink:light-dark(#14141a,#D9DCE3);--mut:light-dark(#5b5f6b,#8a8e9a);--line:light-dark(#dcdde2,#26262C);--acc:#2E5BFF}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Fira Sans",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+header{background:#0B0B0D;color:#D9DCE3;border-bottom:3px solid var(--acc)}
+.hero{max-width:860px;margin:0 auto;padding:clamp(28px,5vw,56px) max(5vw,16px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,40px);align-items:center}
+.hero svg{width:clamp(96px,18vw,168px);height:auto;display:block}
+h1{font:600 clamp(34px,6vw,52px)/1.05 "Fira Sans Condensed",sans-serif;margin:0 0 10px;text-wrap:balance}
+.lead{margin:0;font-size:17px;color:#b9bdc8;max-width:60ch}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:2}
+nav .in{max-width:860px;margin:0 auto;padding:0 max(5vw,16px);display:flex;gap:4px;flex-wrap:wrap}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;color:var(--ink);text-decoration:none;font:600 15px "Fira Sans Condensed",sans-serif;border-bottom:2px solid transparent}
+nav a:hover,nav a:focus-visible{border-bottom-color:var(--acc);outline:none}
+main{max-width:860px;margin:0 auto;padding:8px max(5vw,16px) 64px}
+section{padding-top:32px;border-bottom:1px solid var(--line);padding-bottom:24px}
+section:last-child{border-bottom:0}
+h2{font:600 30px/1.1 "Fira Sans Condensed",sans-serif;margin:0 0 6px}
+h3{font:600 19px/1.3 "Fira Sans Condensed",sans-serif;margin:22px 0 4px}
+.date{color:var(--mut);font-size:14px;margin:0 0 12px}
+p,li{max-width:70ch}
+ul{padding-left:1.2em}
+a{color:var(--acc)}
+footer{max-width:860px;margin:0 auto;padding:0 max(5vw,16px) 40px;color:var(--mut);font-size:14px}
+@media(max-width:600px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header>
+  <div class="hero">
+    <svg viewBox="0 0 1024 1024" role="img" aria-label="Skarosz Stats icon">
+      <rect width="1024" height="1024" fill="#0B0B0D"/>
+      <rect x="64" y="64" width="896" height="896" fill="none" stroke="#2E5BFF" stroke-width="24"/>
+      <line x1="176" y1="804" x2="848" y2="804" stroke="#33333B" stroke-width="10"/>
+      <rect x="212" y="560" width="150" height="232" fill="#FF3B30"/>
+      <rect x="437" y="400" width="150" height="392" fill="#3EC6E0"/>
+      <rect x="662" y="220" width="150" height="572" fill="#D9DCE3"/>
+      <circle cx="200" cy="200" r="30" fill="#FF3B30"/>
+    </svg>
+    <div>
+      <h1>Skarosz Stats</h1>
+      <p class="lead">A small Windows desktop tool that shows the views, likes and comments of your own TikTok and YouTube videos in one window.</p>
+    </div>
+  </div>
+</header>
+<nav><div class="in"><a href="./">About</a><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a></div></nav>
+<main>
+<section id="about">
+  <h2>About</h2>
+  <p>Skarosz Stats is a personal, non-commercial desktop application for the Skarosz streaming channel. After you sign in with TikTok (Login Kit) and add a YouTube Data API key, it reads public statistics of your own videos through the official TikTok Display API and YouTube Data API, and shows them in one table with a daily change and a simple history chart.</p>
+  <ul>
+    <li>Runs entirely on your own Windows computer. There is no server and no account with us.</li>
+    <li>Uses only official APIs. No scraping, no posting, no changes to your accounts.</li>
+    <li>Sign out at any time from the app. Signing out revokes the TikTok access token.</li>
+  </ul>
+</section>
+</main>
+<footer>Skarosz Stats · not affiliated with TikTok or YouTube</footer>
+</body>
+</html>
